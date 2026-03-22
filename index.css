@@ -1,0 +1,47 @@
+body {
+  font-family: "Poppins", sans-serif;
+}
+
+input {
+  display: block;
+  margin-top: 10px;
+  margin-bottom: 10px;
+  width: 100%;
+  padding: 10px;
+  box-sizing: border-box;
+  border: 1px solid #3dd02d;
+  border-radius: 5px;
+  min-width: 400px;
+}
+
+button {
+  display: inline;
+  background: #3dd02d;
+  color: white;
+  padding: 10px;
+  border: 1px solid #3dd02d;
+  font-weight: 600;
+  border-radius: 5px;
+}
+
+#delete-btn {
+  display: inline;
+  background: white;
+  color: #3dd02d;
+  padding: 10px;
+  border: 1px solid #3dd02d;
+  font-weight: 600;
+  border-radius: 5px;
+}
+
+ul {
+  padding-left: 0px;
+}
+li {
+  margin-top: 5px;
+  list-style: none;
+  padding-left: 0px;
+}
+li a {
+  color: #1e9c10;
+}
